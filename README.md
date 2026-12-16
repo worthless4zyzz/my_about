@@ -3,7 +3,7 @@ hi welcome to my website
 game
 
 <!-- HTML -->
-<a href="[https://example.com](https://worthless4zyzz.github.io/JUSTLETMEPLAY/)" class="button">Go to a</a>
+<a href="https://worthless4zyzz.github.io/JUSTLETMEPLAY/" class="button">Go to a</a>
 
 <!-- CSS -->
 <style>

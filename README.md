@@ -1,5 +1,2 @@
-# my_about
-{
-  "name": "Alex Rivera",
-  hi ok
-}
+hi welcome to my website
+
